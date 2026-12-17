@@ -24,7 +24,7 @@ JDK 17 немесе жаңасы қажет. Mac-та Start_Java30.command, Wind
 
 - docs/tasks.json — 30 есептің шарттары, алгоритмдері және тест мысалдары.
 - docs/student_tasks.json — веб-платформадағы тапсырмалар.
-- Оқу практикасының Word есебі оқытушыға бөлек ұсынылады.
+- [Оқу практикасының Word есебі (Java30_Report.docx)](docs/Java30_Report.docx).
 - docs/flowcharts: 30 блок-схема.
 - docs/source_mapping.json: әр есепке арналған оқулық бөлімдерінің нақты сілтемелері.
 - docs/compiler_test_results.txt: 30 бағдарламаны компиляциялап орындаған 90 тест.
