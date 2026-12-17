@@ -1,0 +1,10 @@
+<!doctype html><html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Java30 — Java есептері</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head><body><main>
+<header><p class="author">Java бағдарламалау</p><h1>Java30</h1><p class="subtitle">Үш деңгейдегі 30 практикалық есеп</p></header>
+<form id="solver"><div class="selection"><div><label for="level">Күрделілік деңгейі</label><select id="level"><option value="1">I — арифметика</option><option value="2">II — шарттар мен циклдер</option><option value="3">III — массивтер және мәтін</option></select></div><div><label for="task">Есепті таңдау</label><select id="task"></select></div></div>
+<section class="description"><h2 id="task-title">Есептер жүктелуде…</h2><p id="condition"></p><p class="format" id="format"></p><p class="format" id="sample"></p></section>
+<label for="source">Java коды</label><textarea id="source" rows="13" maxlength="20000" spellcheck="false" autocapitalize="off" autocomplete="off" aria-describedby="code-hint"></textarea><p class="hint" id="code-hint">Шешімді Main класының main әдісіне жазыңыз. Scanner(System.in) арқылы кірісті оқыңыз, System.out арқылы нәтижені шығарыңыз. Ctrl/⌘ + Enter — іске қосу.</p>
+<label for="data">Бағдарламаға берілетін кіріс</label><textarea id="data" rows="2" maxlength="12000" spellcheck="false"></textarea>
+<div class="actions"><button id="run" type="submit">Кодты іске қосу</button><button id="check" type="button" class="secondary">3 тестпен тексеру</button><button id="example" type="button" class="text-button">Кіріс мысалы</button></div></form>
+<section class="output"><div class="output-label"><h2>Нәтиже</h2><span id="status">Кодты жазыңыз</span></div><pre id="result" role="status" aria-live="polite">Java кодын жазып, іске қосыңыз.</pre><div id="test-results"></div></section>
+<details><summary>Шешу алгоритмі және блок-схема</summary><ol id="algorithm"></ol><img id="flowchart" alt="Есептің блок-схемасы" loading="lazy"></details>
+</main></body></html>

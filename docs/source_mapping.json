@@ -1,0 +1,342 @@
+{
+  "book": {
+    "author": "David J. Eck",
+    "title": "Introduction to Programming Using Java",
+    "version": "9.0",
+    "year": 2022,
+    "url": "https://math.hws.edu/javanotes/"
+  },
+  "provenance": "Тақырыптық негіз; есептердің шарттары, шектері, мысалдары және Java шешімдері осы жоба үшін құрастырылған. Кітаптағы дайын 30 есептің нөмірленген іріктемесі емес.",
+  "tasks": [
+    {
+      "id": 1,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "sections": [
+        {
+          "section": "2.5",
+          "title": "Details of Expressions",
+          "url": "https://math.hws.edu/javanotes/c2/s5.html"
+        },
+        {
+          "section": "3.5",
+          "title": "The if Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sections": [
+        {
+          "section": "3.5",
+          "title": "The if Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sections": [
+        {
+          "section": "3.5",
+          "title": "The if Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sections": [
+        {
+          "section": "3.6",
+          "title": "The switch Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s6.html"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "sections": [
+        {
+          "section": "3.6",
+          "title": "The switch Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s6.html"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sections": [
+        {
+          "section": "3.4",
+          "title": "The for Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s4.html"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sections": [
+        {
+          "section": "3.4",
+          "title": "The for Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s4.html"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sections": [
+        {
+          "section": "3.3",
+          "title": "The while and do..while Statements",
+          "url": "https://math.hws.edu/javanotes/c3/s3.html"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sections": [
+        {
+          "section": "3.3",
+          "title": "The while and do..while Statements",
+          "url": "https://math.hws.edu/javanotes/c3/s3.html"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "sections": [
+        {
+          "section": "3.4",
+          "title": "The for Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s4.html"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "sections": [
+        {
+          "section": "7.1",
+          "title": "Array Details",
+          "url": "https://math.hws.edu/javanotes/c7/s1.html"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "sections": [
+        {
+          "section": "7.1",
+          "title": "Array Details",
+          "url": "https://math.hws.edu/javanotes/c7/s1.html"
+        },
+        {
+          "section": "3.5",
+          "title": "The if Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "sections": [
+        {
+          "section": "7.5",
+          "title": "Searching and Sorting",
+          "url": "https://math.hws.edu/javanotes/c7/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sections": [
+        {
+          "section": "7.5",
+          "title": "Searching and Sorting",
+          "url": "https://math.hws.edu/javanotes/c7/s5.html"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sections": [
+        {
+          "section": "7.1",
+          "title": "Array Details",
+          "url": "https://math.hws.edu/javanotes/c7/s1.html"
+        },
+        {
+          "section": "3.3",
+          "title": "The while and do..while Statements",
+          "url": "https://math.hws.edu/javanotes/c3/s3.html"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "sections": [
+        {
+          "section": "2.3",
+          "title": "Strings, Classes, Objects, and Subroutines",
+          "url": "https://math.hws.edu/javanotes/c2/s3.html"
+        },
+        {
+          "section": "3.4",
+          "title": "The for Statement",
+          "url": "https://math.hws.edu/javanotes/c3/s4.html"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "sections": [
+        {
+          "section": "2.3",
+          "title": "Strings, Classes, Objects, and Subroutines",
+          "url": "https://math.hws.edu/javanotes/c2/s3.html"
+        },
+        {
+          "section": "3.3",
+          "title": "The while and do..while Statements",
+          "url": "https://math.hws.edu/javanotes/c3/s3.html"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "sections": [
+        {
+          "section": "2.3",
+          "title": "Strings, Classes, Objects, and Subroutines",
+          "url": "https://math.hws.edu/javanotes/c2/s3.html"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "sections": [
+        {
+          "section": "3.3",
+          "title": "The while and do..while Statements",
+          "url": "https://math.hws.edu/javanotes/c3/s3.html"
+        },
+        {
+          "section": "4.2",
+          "title": "Static Subroutines and Static Variables",
+          "url": "https://math.hws.edu/javanotes/c4/s2.html"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "sections": [
+        {
+          "section": "7.5",
+          "title": "Searching and Sorting",
+          "url": "https://math.hws.edu/javanotes/c7/s5.html"
+        }
+      ]
+    }
+  ]
+}
